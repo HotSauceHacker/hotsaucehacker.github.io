@@ -4,6 +4,9 @@ title: "Accountability for Autonomous Agents Starts with AI Influence Levels"
 date: 2026-12-02 21:00:00 -0500
 categories: AI
 tags: [AIL, AIL 3, AI Agents, Accountability]
+image:
+  path: /assets/img/posts/ail-accountability-header.jpg
+  alt: A machine hand drafts a page while a human hand signs at the foot of it
 ---
 
 I want to reinforce the need for AI Influence Levels (AIL) as a system, and then make the case for the one thing I think it needs next, accountability at the top of the scale.
@@ -52,4 +55,4 @@ Levels tell readers how a piece of work was made, and an owner of record tells t
 
 *The views here are my own and not those of my employer.*
 
-AIL 3 — AI created, human full structure. Accountable: the author, who approved this text. [What is AIL?](https://danielmiessler.com/blog/ai-influence-level-ail)
+AIL 3 — AI created, human full structure. Header image: AI generated (Gemini), chosen by the author. Accountable: the author, who approved this text. [What is AIL?](https://danielmiessler.com/blog/ai-influence-level-ail)
